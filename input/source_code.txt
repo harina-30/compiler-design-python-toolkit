@@ -1,0 +1,5 @@
+int sum = 10;
+float value = sum + 20;
+if(sum > 5){
+    sum = sum + 1;
+}
