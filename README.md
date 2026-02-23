@@ -1,7 +1,9 @@
 # Compiler Design Toolkit in Python
 
 NAME : HARINA MAVEER KUMAR
+
 CLASS: CSE - E 
+
 REG NO: RA2311003050356
 
 A full implementation of compiler design algorithms using Python.
