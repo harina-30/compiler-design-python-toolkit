@@ -1,9 +1,9 @@
-from modules.lexical_analyzer import run_lexical_analyzer
-from modules.regex_to_nfa import run_regex_to_nfa
-from modules.nfa_to_dfa import run_nfa_to_dfa
-from modules.first_follow import run_first_follow
-from modules.left_recursion import run_left_recursion
-from modules.parsing_table import run_parsing_table
+from lexical_analyzer import run_lexical_analyzer
+from regex_to_nfa import run_regex_to_nfa
+from nfa_to_dfa import run_nfa_to_dfa
+from first_follow import run_first_follow
+from left_recursion import run_left_recursion
+from parsing_table import run_parsing_table
 
 def main():
 
